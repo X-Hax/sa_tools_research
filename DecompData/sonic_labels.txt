@@ -242321,7 +242321,7 @@
 20924800=texture_HotShelter3
 20838928=texlist_HotShelter4
 20838496=texture_HotShelter4
-21047560=texlist_lightning
+21047560=texlist_stg12_lightning
 21047464=textures_stg12_lightning
 21047456=texlist_HotShelter0
 21046016=texture_HotShelter0
